@@ -1,0 +1,2 @@
+export const names='Classic Butter|Chocolate Chip|Lemon Lavender|Crunchy Corn Cereal|Crunchy Chocolate Malt|Roasted Black Sesame|Speculoos|Salted Caramel|Peanut Butter|Raspberry Jelly|Coffee Beans|Mango Passion Jelly|Thai Tea Caramel|Matcha|Strawberry Dust|Durian Dust|Oatmeal Raisin Cookies|Riceberry (gluten free)'.split('|')
+export const menu=names.flatMap((name,i)=>(i<7?[330,440]:i<13?[350]:i===13?[380]:i<16?[350,500]:i===16?[300]:[330]).map((price,j)=>({name,i,price,size:j?'L · 20 balls':i===16?'S':i>=7&&i<=13?'S · 10 balls':'S · 12 balls'})))
